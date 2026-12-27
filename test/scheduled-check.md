@@ -1,2 +1,0 @@
-metricool: OK
-github: OK
